@@ -53,13 +53,13 @@ ln -s ../03_mapping_star/SRR17062759.Aligned.sortedByCoord.out.bam .
 
 ```
 htseq-count \
-	--format=bam \
-	--order=pos \
-	--stranded=no \
-	--type=gene \
-	--idattr=ID \
-	SRR17062759.Aligned.sortedByCoord.out.bam \
-	/pickett_shared/teaching/RNASeq_workshop/raw_data/reference/Athaliana_447_Araport11.gene_exons.gff3 \
-	> SRR17062759.counts.txt \
-	2> SRR17062759.out
+  --format=bam \
+  --order=pos \
+  --stranded=no \
+  --type=gene \
+  --idattr=ID \
+  SRR17062759.Aligned.sortedByCoord.out.bam \
+  /pickett_shared/teaching/RNASeq_workshop/raw_data/reference/Athaliana_447_Araport11.gene_exons.gff3 \
+  > SRR17062759.counts.txt \
+  2> SRR17062759.out
 ```
