@@ -106,7 +106,7 @@ for R1 in /pickett_shared/teaching/RNASeq_workshop/final_outputs/02_trimming/cut
     --readFilesIn $R1 $R2 \
     --runThreadN 2 \
     --readFilesCommand zcat \
-    --outFileNamePrefix $BASE \
+    --outFileNamePrefix ${BASE}. \
     --limitBAMsortRAM 13905678955 \
     --outSAMtype BAM SortedByCoordinate
 done
