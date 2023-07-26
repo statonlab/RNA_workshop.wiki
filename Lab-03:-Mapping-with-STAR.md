@@ -99,6 +99,7 @@ Useful when multiple RNA-seq data needs to be run.
 for R1 in /pickett_shared/teaching/RNASeq_workshop/final_outputs/02_trimming/cut*_1.fastq.gz; do
   R2=`sed 's/_1/_2/' <(echo $R1)`
   BASE=$( basename $R1 | sed 's/_1.fastq.gz//g')
+  BASE=`sed 's/cut_//' <(echo $BASE)`
 
   STAR \
     --genomeDir ./Star_index \
