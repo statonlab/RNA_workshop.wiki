@@ -6,7 +6,16 @@ IGV requires that any BAM files loaded into IGV must be sorted and indexed. You 
 
 A BAM Index file, or BAI for short, is an external table of contents for its respective BAM file. This file contains no actual sequence data, instead containing the chromosome names for your organism of interest. On its own, a BAI file is useless, but with a corresponding BAM file, it allows programs to jump to a specific point in the BAM file without having to go through every other sequence in the file.
 
-To index our bam files, run the following command in the 03_mapping_star directory:
+```
+mkdir 04_igv
+cd 04_igv
+ln -s ../03_mapping_star/SRR17062759.Aligned.sortedByCoord.out.bam .
+ln -s /pickett_shared/teaching/RNASeq_workshop/raw_data/reference/Athaliana_447_TAIR10.fa .
+ln -s /pickett_shared/teaching/RNASeq_workshop/raw_data/reference/Athaliana_447_Araport11.gene_exons.gff3 .
+```
+
+
+To index our bam files, run the following command:
 
 ```
 spack load /iutw2qe
@@ -32,26 +41,7 @@ cd ~/Downloads
 Once you are within your Downloads folder, run the following commands:
 
 ```
-mkdir IGV_files
-cd IGV_files
-
-scp <your_username>@centaur.ag.utk.edu:/pickett_shared/teaching/RNASeq_workshop/raw_data/reference/Athaliana_447_TAIR10.fa .
-```
-
-## Copy Gene Annotation
-
-It is a good idea to copy your genome's annotation file, as a way to contextualize your expression data with the location of the coding sequences:
-
-```
-scp <your_username>@centaur.ag.utk.edu:/pickett_shared/teaching/RNASeq_workshop/raw_data/reference/Athaliana_447_Araport11.gene_exons.gff3 .
-```
-
-## Copy BAM files
-
-Finally, we will copy one of the BAM files, and its corresponding index files, to this directory:
-
-```
-scp -r <your_username>@centaur.ag.utk.edu:/pickett_shared/teaching/RNASeq_workshop/analysis/<your_username>/03_mapping_star/SRR17062759.Aligned.sortedByCoord.out.bam* .
+scp -r <your_username>@centaur.ag.utk.edu:/pickett_shared/teaching/RNASeq_workshop/analysis/<your_username>/04_igv .
 ```
 
 # Step 4: Load Data Onto IGV
