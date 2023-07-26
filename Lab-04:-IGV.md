@@ -18,7 +18,7 @@ ln -s /pickett_shared/teaching/RNASeq_workshop/raw_data/reference/Athaliana_447_
 To index our bam files, run the following command:
 
 ```
-spack load /iutw2qe
+spack load /b7zjybq
 samtools index SRR17062759.Aligned.sortedByCoord.out.bam
 ```
 
