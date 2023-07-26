@@ -39,8 +39,8 @@ Change to your analysis directory and run the following:
 ```
 # go to your personal analysis directory
 
-mkdir 04_count_htseq
-cd 04_count_htseq
+mkdir 05_count_htseq
+cd 05_count_htseq
 ```
 
 Link the bam file from your previous STAR mapping results.
