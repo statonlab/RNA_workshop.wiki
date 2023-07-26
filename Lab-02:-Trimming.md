@@ -26,8 +26,9 @@ raw_data/
           Athaliana_447_TAIR10.fa
 
 analysis/
-    01_fastqc/
-    02_trimming/ (we'll make this today)
+    username/
+        01_fastqc/
+        02_trimming/ (we'll make this today)
 ```
 
 # Steps:
