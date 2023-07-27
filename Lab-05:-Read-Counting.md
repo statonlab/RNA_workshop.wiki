@@ -63,3 +63,26 @@ htseq-count \
   > SRR17062759.counts.txt \
   2> SRR17062759.out
 ```
+
+## Appendix
+
+Scale up to perform counts on all samples:
+
+```
+ln -s ../03_mapping_star/*bam .
+
+for i in *bam ; do
+BASE=$( basename ${i%%.Aligned.sortedByCoord.out.bam} )
+
+  htseq-count \
+    --format=bam \
+    --order=pos \
+    --stranded=no \
+    --type=gene \
+    --idattr=ID \
+    $i \
+    /pickett_shared/teaching/RNASeq_workshop/raw_data/reference/Athaliana_447_Araport11.gene_exons.gff3 \
+    > ${BASE}.counts.txt \
+    2> ${BASE}.out
+done
+```
