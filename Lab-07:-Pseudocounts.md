@@ -28,12 +28,15 @@ mkdir salmon_results
 ```
 ln -s /pickett_shared/teaching/RNASeq_workshop/final_outputs/02_trimming/cut_SRR170627* .
 for i in cut_SRR170627*_1.fastq.gz ; do
+  base=${i%%_1.fastq.gz}
+  base=${base#cut_}
   /pickett_shared/software/salmon-latest_linux_x86_64/bin/salmon quant \
   -i salmon_index \
   -l A \
-  -1 $i \
-  -2 ${i%%1.fastq.gz}2.fastq.gz \
-  -p 2 --validateMappings \
-  -o salmon_results/${i%%_1.fastq.gz}_quant
+  -1 cut_${base}_1.fastq.gz \
+  -2 cut_${base}_2.fastq.gz \
+  -p 2 \
+  --validateMappings \
+  -o salmon_results/${base}_quant
 done
 ```
