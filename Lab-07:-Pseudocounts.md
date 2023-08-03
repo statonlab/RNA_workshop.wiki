@@ -1,8 +1,39 @@
-# Pseudocounting with Kallisto
+# Pseudocounting with Salmon
 
-## Kallisto general usage:
+## Prepare a directory for pseudocounting:
 
 ```
-kallisto index -i <outname>.idx <reference fasta>
-kallisto quant -i <transcripts> -b 100 -o $outdir $R1 $R2
+mkdir 07_pseudocount
+cd 07_pseudocount
+ln -s /pickett_shared/teaching/RNASeq_workshop/final_outputs/02_trimming/cut_SRR17062759_* .
+ln -s /pickett_shared/teaching/RNASeq_workshop/raw_data/reference/Athaliana_447_Araport11.cds.fa .
+```
+
+## First we must create a Salmon index of our transcripts:
+
+```
+/pickett_shared/software/salmon-latest_linux_x86_64/bin/salmon index -t Athaliana_447_Araport11.cds.fa -i salmon_index
+```
+
+## Now we can run the actual counting step:
+
+```
+mkdir salmon_results
+/pickett_shared/software/salmon-latest_linux_x86_64/bin/salmon quant -i salmon_index -l A -1 cut_SRR17062759_1.fastq.gz -2 cut_SRR17062759_2.fastq.gz -p 2 --validateMappings -o salmon_results/SRR17062759_quant
+```
+
+
+## Run a loop to count all samples:
+
+```
+ln -s /pickett_shared/teaching/RNASeq_workshop/final_outputs/02_trimming/cut_SRR170627* .
+for i in cut_SRR170627*_1.fastq.gz ; do
+  /pickett_shared/software/salmon-latest_linux_x86_64/bin/salmon quant \
+  -i salmon_index \
+  -l A \
+  -1 $i \
+  -2 ${i%%1.fastq.gz}2.fastq.gz \
+  -p 2 --validateMappings \
+  -o salmon_results/${i%%_1.fastq.gz}_quant
+done
 ```
