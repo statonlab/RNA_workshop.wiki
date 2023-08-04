@@ -62,7 +62,7 @@ fastqc -o fastqc_output ./SRR17062759_1.fastq.gz
 This creates an HTML file that is unable to be viewed on Terminal. Using the `scp` command, copy this file to your personal computer to open the HTML file for viewing.
 
 ```
-scp <your_username>@centaur.ag.utk.edu:/pickett_shared/teaching/RNASeq_workshop/analysis/<your_username>/01_fastqc/fastqc_output/*html .
+scp <your_username>@sphinx.ag.utk.edu:/pickett_shared/teaching/RNASeq_workshop/analysis/<your_username>/01_fastqc/fastqc_output/*html .
 ```
 
 ## Challenge
