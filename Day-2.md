@@ -2,17 +2,17 @@
 
 |**Time**|**Lecture**                |**Lab**                        |**Instructor**|
 |:-      |:-                         |:-                             |:-            |
-|9:00    |                           |                               |              |
+|9:00    | Mapping with STAR         |                               | Lav          |
 |9:10    |                           |                               |              |
 |9:20    |                           |                               |              |
 |9:30    |                           | [[Lab 03: Mapping with STAR]] |              |
 |9:40    |                           |                               |              |
 |9:50    |                           |                               |              |
 |10:00   | 10 minute break           | :coffee:                      |              |
-|10:10   |                           |                               |              |
+|10:10   | gtf / gff formats         |                               | Lav          |
 |10:20   |                           |                               |              |
 |10:30   |                           |                               |              |
-|10:40   |                           |                               |              |
+|10:40   | Visualization with IGV    |                               | Matt         |
 |10:50   |                           |                               |              |
 |11:00   | 10 minute break           | :coffee:                      |              |
 |11:10   |                           | [[Lab 04: IGV]]               |              |
