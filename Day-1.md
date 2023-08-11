@@ -3,7 +3,7 @@
 |**Time**|**Lecture**                |**Lab**                      |**Instructor**|
 |:-      |:-                         |:-                           |:-            |
 |9:00    | Introduction / Overview   |                             | Ryan         |
-|9:10    | Introduction to RNA-Seq   |                             | Matt         |
+|9:10    | [Introduction to RNA-Seq](https://docs.google.com/presentation/d/1SSd69xalBoZ9j9yd3srqnS6adHqCRWwY3JYaA_euVaQ/edit?usp=sharing)   |                             | Matt         |
 |9:20    |                           |                             |              |
 |9:30    |                           |                             |              |
 |9:40    |                           |                             |              |
