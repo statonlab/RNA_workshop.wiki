@@ -15,7 +15,7 @@
 |10:40   |                           |                             |              |
 |10:50   |                           |                             |              |
 |11:00   | 10 minute break           | :coffee:                    |              |
-|11:10   | Library prep and trimming |                             | Beant        |
+|11:10   | [Library prep and trimming](https://docs.google.com/presentation/d/1JvrFhL_pUGi4UfK_MYaSyGcTRKxGgXUK/edit?usp=sharing&ouid=105960712942671410972&rtpof=true&sd=true) |                             | Beant        |
 |11:20   |                           |                             |              |
 |11:30   |                           | [[Lab 02: Trimming]]        | Beant        |
 |11:40   |                           |                             |              |
