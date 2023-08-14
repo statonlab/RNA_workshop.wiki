@@ -66,7 +66,7 @@ cd 02_trimming
 Create symbolic links to the raw data:
 
 ```
-ln -s /pickett_shared/teaching/RNASeq_workshop/raw_data/reads/SRR17062759* ./
+ln -s /pickett_shared/teaching/RNASeq_workshop/raw_data/reads/SRR17062759* .
 ```
 
 
