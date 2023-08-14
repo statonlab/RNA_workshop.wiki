@@ -30,3 +30,11 @@ export SPACK_ROOT=/pickett_shared/spack
 PATH=$PATH:$HOME/bin:$SPACK_ROOT/bin
 . $SPACK_ROOT/share/spack/setup-env.sh
 ```
+
+## Data used in this course:
+
+[Publication on *Arabidopsis thaliana* strigolactone study](https://onlinelibrary.wiley.com/doi/full/10.1111/ppl.13681)
+
+[Raw read data on NCBI](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA784414)
+
+[Raw read data on ENA](https://www.ebi.ac.uk/ena/browser/view/PRJNA784414)
