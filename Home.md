@@ -38,3 +38,7 @@ PATH=$PATH:$HOME/bin:$SPACK_ROOT/bin
 [Raw read data on NCBI](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA784414)
 
 [Raw read data on ENA](https://www.ebi.ac.uk/ena/browser/view/PRJNA784414)
+
+## Other useful info
+
+[[Using tmux to run jobs in the background]]
