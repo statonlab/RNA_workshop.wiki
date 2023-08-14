@@ -12,6 +12,11 @@ Welcome to the RNA_workshop wiki!
 - [[Day 4]] - Thursday, August 17
 - [[Day 5]] - Friday, August 18
 
+To connect to the Sphinx server (while connected to eduroam wifi or connected to UTK VPN):
+```
+ssh <your_netid>@sphinx.ag.utk.edu
+```
+
 The directory we are using on sphinx:
 ```
 /pickett_shared/teaching/RNASeq_workshop
