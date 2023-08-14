@@ -4,7 +4,7 @@ Course syllabus and content will be posted here as the course progresses. Be sur
 
 ### Before the workshop begins, please check out:
 
-[[Getting started with UTIA Computing Resources]]
+[Getting started with UTIA Computing Resources](https://github.com/statonlab/CLI_workshop/wiki/Getting-started-with-UTIA-Computing-Resources)
 
 ### Agenda
 
