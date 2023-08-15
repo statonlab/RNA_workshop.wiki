@@ -10,8 +10,6 @@ A BAM Index file, or BAI for short, is an external table of contents for its res
 mkdir 04_igv
 cd 04_igv
 ln -s ../03_mapping_star/SRR17062759.Aligned.sortedByCoord.out.bam .
-ln -s /pickett_shared/teaching/RNASeq_workshop/raw_data/reference/Athaliana_447_TAIR10.fa .
-ln -s /pickett_shared/teaching/RNASeq_workshop/raw_data/reference/Athaliana_447_Araport11.gene_exons.gff3 .
 ```
 
 
@@ -41,7 +39,7 @@ cd ~/Downloads
 Once you are within your Downloads folder, run the following commands:
 
 ```
-scp <your_username>@centaur.ag.utk.edu:/pickett_shared/teaching/RNASeq_workshop/analysis/<your_username>/04_igv/*.bam* .
+scp <your_username>@centaur.ag.utk.edu:/pickett_shared/teaching/RNASeq_workshop/analysis/<your_username>/04_igv/SRR17062759.Aligned.sortedByCoord.out.bam* .
 ```
 
 # Step 4: Load Data Onto IGV
@@ -57,10 +55,6 @@ Go to _Tracks > Local File ..._ and select one or more BAM files to load onto IG
 ## Navigating IGV
 
 To zoom into a chromosome, you can use the zoom slider on the top right corner of IGV, the `+` or `-` keys on your computer, or click and drag on the genome ruler to select an area of interest.
-
-To scroll through a chromosome, use the left and right arrow keys. The up and down keys will scroll through the selected Alignment track.
-
-Since we have loaded a Feature track, we can jump forward a feature using `Ctrl + F`, and jump back a feature using `Ctrl + B`. Note that Mac users will still need to use the `Ctrl` key, not `Command`.
 
 ## Saving and Loading Sessions
 
