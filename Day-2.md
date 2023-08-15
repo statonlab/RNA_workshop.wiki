@@ -16,7 +16,7 @@
 |10:10   | gtf / gff formats         |                               | Lav          |
 |10:20   |                           |                               |              |
 |10:30   |                           |                               |              |
-|10:40   | Visualization with IGV    |                               | Matt         |
+|10:40   | [Visualization with IGV](https://docs.google.com/presentation/d/1tbXCgAMeKDvpOhAJK3Aj_GODNx0KVdzLvNZhvc-BG8k/edit?usp=sharing)    |                               | Matt         |
 |10:50   |                           |                               |              |
 |11:00   | 10 minute break           | :coffee:                      |              |
 |11:10   |                           | [[Lab 04: IGV]]               |              |
