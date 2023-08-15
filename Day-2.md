@@ -1,5 +1,7 @@
 ## Agenda
 
+[Publication on gff3/gtf formatting best practices](https://drive.google.com/file/d/1vcjLV45fnInuNcdWV_QSzsGLLMw97B2F/view?usp=share_link)
+
 |**Time**|**Lecture**                |**Lab**                        |**Instructor**|
 |:-      |:-                         |:-                             |:-            |
 |9:00    | [Mapping with STAR](https://docs.google.com/presentation/d/1pDn-eJOQIveAUMu6taJ0t6GMYm8tjjzw/edit#slide=id.p1)         |                               | Lav          |
