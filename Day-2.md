@@ -3,7 +3,7 @@
 |**Time**|**Lecture**                |**Lab**                        |**Instructor**|
 |:-      |:-                         |:-                             |:-            |
 |9:00    | [Mapping with STAR](https://docs.google.com/presentation/d/1pDn-eJOQIveAUMu6taJ0t6GMYm8tjjzw/edit#slide=id.p1)         |                               | Lav          |
-|9:10    |                           |                               |              |
+|9:10    |  [Discussion Board](https://padlet.com/lyadav/rnaseq-workshop-read-mapping-gh4qorigum3ntoqn)                         |                               |              |
 |9:20    |                           |                               |              |
 |9:30    |                           | [[Lab 03: Mapping with STAR]] |              |
 |9:40    |                           |                               |              |
