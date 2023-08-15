@@ -1,6 +1,8 @@
-## Agenda
+
 
 [Publication on gff3/gtf formatting best practices](https://drive.google.com/file/d/1vcjLV45fnInuNcdWV_QSzsGLLMw97B2F/view?usp=share_link)
+
+## Agenda
 
 |**Time**|**Lecture**                |**Lab**                        |**Instructor**|
 |:-      |:-                         |:-                             |:-            |
