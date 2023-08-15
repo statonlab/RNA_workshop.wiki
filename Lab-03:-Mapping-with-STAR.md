@@ -3,7 +3,9 @@
 Trimmed Reads are Mapped onto the Reference Genome
 
 ## SOFTWARE
-[STAR - Spliced Transcripts Alignment to a Reference STAR2.5.3 manual](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3530905/)
+[STAR - Spliced Transcripts Alignment Publication](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3530905/)
+
+[STAR Manual 2.7.0a](https://physiology.med.cornell.edu/faculty/skrabanek/lab/angsd/lecture_notes/STARmanual.pdf)
 
 ## **Mapping Reads with STAR**
 Aligning reads with STAR is a two-step process:
