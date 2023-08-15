@@ -21,7 +21,6 @@ spack load star
 mkdir 03_mapping_star
 cd 03_mapping_star
 ln -s /pickett_shared/teaching/RNASeq_workshop/final_outputs/02_trimming/cut*.fastq.gz ./
-cd ..
 
 mkdir Star_index
 cd Star_index
