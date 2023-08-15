@@ -24,11 +24,11 @@ samtools index SRR17062759.Aligned.sortedByCoord.out.bam
 
 This process takes only a few seconds. You will only get a message if there are any errors, so the job will simply stop running if everything runs smoothly.
 
-# Step 2: Download IGV
+# Step 2: Access IGV
 
-Go to IGV's [Download page](https://software.broadinstitute.org/software/igv/download), located in the menu on the left of the page, and download the IGV app for your brand of computer.
+Go to IGV's [web browser app](https://igv.org/app). While a downloadable version is available, we prefer using this version.
 
-# Step 3: Copy Sequences, BAM, and Index Files
+# Step 3: Copy BAM and Index Files
 
 Since IGV is a desktop program, you will need to copy all of your files from the server to your personal computer.
 
@@ -41,20 +41,18 @@ cd ~/Downloads
 Once you are within your Downloads folder, run the following commands:
 
 ```
-scp -r <your_username>@centaur.ag.utk.edu:/pickett_shared/teaching/RNASeq_workshop/analysis/<your_username>/04_igv .
+scp <your_username>@centaur.ag.utk.edu:/pickett_shared/teaching/RNASeq_workshop/analysis/<your_username>/04_igv/*.bam* .
 ```
 
 # Step 4: Load Data Onto IGV
 
 ## Loading a Genome Sequence
 
-To load a new genome onto IGV, go to _Genomes > Load Genome from File..._, and select `Ppersica_v2.0_chr1.fa`. From this point on, if you want to use this genome again, you can simply select it from the Genome drop-down box in the top left corner of IGV.
+IGV allows you to load a new genome onto IGV: go to _Genomes > Local File ..._, and select your genome Fasta file of interest. In this lab, because we are using the TAIR 10 genome assembly, we do not have to load our genome; scroll down the list of default genomes, and select _A. thaliana (TAIR 10)_.
 
 ## Loading BAM Files and Genome Annotation
 
-Go to _File > Load from File..._ and select one or more BAM files to load onto IGV. This will add two tracks for each BAM file - a Coverage track that shows how many reads, in total, cover a given base in the genome, and an Alignment track that shows each read in relation to the reference genome.
-
-The GFF file is loaded in the same manner. It will be added to a Feature track that displays each gene feature, including coding and non-coding regions.
+Go to _Tracks > Local File ..._ and select one or more BAM files to load onto IGV. This will add two tracks for each BAM file - a Coverage track that shows how many reads, in total, cover a given base in the genome, and an Alignment track that shows each read in relation to the reference genome.
 
 ## Navigating IGV
 
@@ -66,4 +64,4 @@ Since we have loaded a Feature track, we can jump forward a feature using `Ctrl 
 
 ## Saving and Loading Sessions
 
-To save your current IGV session, which will include all alignment and annotation files loaded, go to _File > Save Session..._. To load it, simply go to _File > Open Session..._ and select that session.
+To save your current IGV session, which will include all alignment and annotation files loaded, go to _Session > Save ..._. To load it, simply go to _Session > Local File..._ and select that session.
