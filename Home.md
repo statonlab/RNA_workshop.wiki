@@ -39,6 +39,8 @@ PATH=$PATH:$HOME/bin:$SPACK_ROOT/bin
 
 [Raw read data on ENA](https://www.ebi.ac.uk/ena/browser/view/PRJNA784414)
 
+[Arabidopsis TAIR reference genome and annotation files](https://data.jgi.doe.gov/refine-download/phytozome?organism=Athaliana&_gl=1*6byvx0*_ga*MTQ4NTM4Mzc1LjE2ODY1OTA4NTA.*_ga_YBLMHYR3C2*MTY5MDkxMzcxMS41LjAuMTY5MDkxMzcxMS4wLjAuMA..&expanded=Phytozome-447)
+
 ## Other useful info
 
 [[Using tmux to run jobs in the background]]
