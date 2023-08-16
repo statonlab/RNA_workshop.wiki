@@ -31,7 +31,7 @@ names(original_gene_list) <- df$Name
 # omit any NA values 
 gene_list<-na.omit(original_gene_list)
 
-# sort the list in decreasing order (required for clusterProfiler)
+# sort the list in descending order
 gene_list = sort(gene_list, decreasing = TRUE)
 
 Gene_ontology <- gseGO(geneList=gene_list, 
