@@ -18,15 +18,15 @@ library(AT_DB, character.only = TRUE)
 keytypes(org.Dm.eg.db)
 
 # reading in data from deseq2
-df = read.csv("Significant_Genes_max2.csv", header=TRUE)
+data = read.csv("Significant_Genes_max2.csv", header=TRUE)
 
 head(df)
 
 # we want the log2 fold change 
-original_gene_list <- df$log2FoldChange
+original_gene_list <- data$log2FoldChange
 
 # name the vector
-names(original_gene_list) <- df$Name
+names(original_gene_list) <- data$Name
 
 # omit any NA values 
 gene_list<-na.omit(original_gene_list)
