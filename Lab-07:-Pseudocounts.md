@@ -3,6 +3,12 @@
 ## Required R packages
 
 ```
+install.packages("tidyverse")
+install.packages("pheatmap")
+BiocManager::install("tximport")
+BiocManager::install("GenomicFeatures")
+
+
 library(tidyverse)
 library(tximport)
 library(GenomicFeatures)
