@@ -14,8 +14,7 @@ library(ggplot2)
 # Arabidopsis Database
 AT_DB = "org.At.tair.db"
 BiocManager::install(AT_DB, character.only = TRUE)
-library(AT_DB
-, character.only = TRUE)
+library(AT_DB, character.only = TRUE)
 keytypes(org.Dm.eg.db)
 
 # reading in data from deseq2
