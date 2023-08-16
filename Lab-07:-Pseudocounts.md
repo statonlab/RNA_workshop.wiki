@@ -43,7 +43,8 @@ mkdir salmon_results
   -l A \
   -1 cut_SRR17062759_1.fastq.gz \
   -2 cut_SRR17062759_2.fastq.gz \
-  -p 2 --validateMappings \
+  -p 2 \
+  --validateMappings \
   -o salmon_results/SRR17062759_quant
 ```
 
