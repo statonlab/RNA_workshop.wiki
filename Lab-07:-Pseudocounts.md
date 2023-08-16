@@ -36,7 +36,13 @@ ln -s /pickett_shared/teaching/RNASeq_workshop/raw_data/reference/Athaliana_447_
 
 ```
 mkdir salmon_results
-/pickett_shared/software/salmon-latest_linux_x86_64/bin/salmon quant -i salmon_index -l A -1 cut_SRR17062759_1.fastq.gz -2 cut_SRR17062759_2.fastq.gz -p 2 --validateMappings -o salmon_results/SRR17062759_quant
+/pickett_shared/software/salmon-latest_linux_x86_64/bin/salmon quant \
+  -i salmon_index \
+  -l A \
+  -1 cut_SRR17062759_1.fastq.gz \
+  -2 cut_SRR17062759_2.fastq.gz \
+  -p 2 --validateMappings \
+  -o salmon_results/SRR17062759_quant
 ```
 
 
