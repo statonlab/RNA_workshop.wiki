@@ -1,5 +1,14 @@
 # Pseudocounting with Salmon
 
+## Required R packages
+
+```
+library(tidyverse)
+library(tximport)
+library(GenomicFeatures)
+library(pheatmap)
+```
+
 ## Prepare a directory for pseudocounting:
 
 ```
