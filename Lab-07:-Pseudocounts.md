@@ -22,7 +22,7 @@ library(pheatmap)
 ```
 mkdir 07_pseudocount
 cd 07_pseudocount
-ln -s /pickett_shared/teaching/RNASeq_workshop/final_outputs/02_trimming/cut_SRR17062759_* .
+ln -s /pickett_shared/teaching/RNASeq_workshop/final_outputs/02_trimming/cut_SRR* .
 ln -s /pickett_shared/teaching/RNASeq_workshop/raw_data/reference/Athaliana_447_Araport11.cds.fa .
 ```
 
@@ -30,12 +30,15 @@ ln -s /pickett_shared/teaching/RNASeq_workshop/raw_data/reference/Athaliana_447_
 
 Note: For the salmon commands, we're going to be calling the salmon binary directly, which means we don't have to load the package using module or any other package manager. The file we'll be using is located at `/pickett_shared/software/salmon-latest_linux_x86_64/bin/`.
 
+(~1 minute to run)
+
 ```
 /pickett_shared/software/salmon-latest_linux_x86_64/bin/salmon index -t Athaliana_447_Araport11.cds.fa -i salmon_index
 ```
 
-## Now we can run the actual counting step:
+## Now we can run the actual counting step on a single sample:
 
+(~2 minutes to run)
 ```
 mkdir salmon_results
 /pickett_shared/software/salmon-latest_linux_x86_64/bin/salmon quant \
