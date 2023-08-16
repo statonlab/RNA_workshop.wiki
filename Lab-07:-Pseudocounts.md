@@ -28,6 +28,8 @@ ln -s /pickett_shared/teaching/RNASeq_workshop/raw_data/reference/Athaliana_447_
 
 ## First we must create a Salmon index of our transcripts:
 
+Note: For the salmon commands, we're going to be calling the salmon binary directly, which means we don't have to load the package using module or any other package manager. The file we'll be using is located at `/pickett_shared/software/salmon-latest_linux_x86_64/bin/`.
+
 ```
 /pickett_shared/software/salmon-latest_linux_x86_64/bin/salmon index -t Athaliana_447_Araport11.cds.fa -i salmon_index
 ```
