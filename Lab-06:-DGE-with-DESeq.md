@@ -9,7 +9,7 @@ As mentioned in the slides, there are multiple uses for DESeq2, but this section
 First, we will need to copy the results of HTSeq to your computer. The counts files for all samples will be needed: copy the files with this command:
 
 ```
-scp <your_username>@sphinx.ag.utk.edu:/pickett_shared/teaching/EPP575_Jan2022/final_outputs/4_featureCount/*.counts.txt .
+scp <your_username>@sphinx.ag.utk.edu:/pickett_shared/teaching/RNASeq_workshop/final_outputs/05_count_htseq/*.counts.txt .
 ```
 
 Make sure the target directory is one you know, as you will need to navigate to the directory to load the files.
