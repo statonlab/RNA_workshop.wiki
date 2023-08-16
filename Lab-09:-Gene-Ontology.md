@@ -20,7 +20,7 @@ keytypes(org.Dm.eg.db)
 # reading in data from deseq2
 data = read.csv("Significant_Genes_max2.csv", header=TRUE)
 
-head(df)
+head(data)
 
 # we want the log2 fold change 
 original_gene_list <- data$log2FoldChange
