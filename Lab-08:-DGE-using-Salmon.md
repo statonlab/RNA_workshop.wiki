@@ -94,6 +94,7 @@ Create a plot for a single gene
 ```
 plotCounts(dds, gene="AT1G53480", intgroup="condition")
 ```
+[premade plot](https://github.com/statonlab/RNA_workshop/blob/main/images/AT1G53480.pdf)
 
 Create a PCA plot
 ```
@@ -101,6 +102,7 @@ rld <- rlog(dds_data, blind = FALSE)
 plotPCA(rld, intgroup = c("condition"))
 res_lfc <- subset(res_sig, abs(log2FoldChange) > 1) 
 ```
+[premade pca](https://github.com/statonlab/RNA_workshop/blob/main/images/pca.pdf)
 
 Create a heatmap
 ```
@@ -109,4 +111,4 @@ genes <- order(res_lfc$log2FoldChange, decreasing=TRUE)[1:50]
 pheatmap(assay(vsd)[genes, ], cluster_rows=TRUE, show_rownames=TRUE,
          cluster_cols=TRUE)
 ```
-
+[premade heatmap](https://github.com/statonlab/RNA_workshop/blob/main/images/heatplot.pdf)
