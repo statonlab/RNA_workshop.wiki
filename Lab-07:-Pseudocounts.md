@@ -2,6 +2,8 @@
 
 ## Required R packages
 
+These packages aren't required for Salmon, but it would be good to try and install them before we get to the downstream steps.
+
 ```
 install.packages("tidyverse")
 install.packages("pheatmap")
