@@ -2,7 +2,7 @@
 
 |**Time**|**Lecture**                           |**Lab**                      |**Instructor**|
 |:-      |:-                                    |:-                           |:-            |
-|9:00    | Read Counting                        |                             | Ryan         |
+|9:00    | [Read Counting](https://docs.google.com/presentation/d/1GZ4ra_nMh7AEytaioKlK0L60m9aG10WUffi7GWF2cxg/edit?usp=sharing)                        |                             | Ryan         |
 |9:10    |                                      |                             |              |
 |9:20    |                                      |                             |              |
 |9:30    |                                      | [[Lab 05: Read Counting]]   | Ryan         |
