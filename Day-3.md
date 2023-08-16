@@ -9,7 +9,7 @@
 |9:40    |                                      |                             |              |
 |9:50    |                                      |                             |              |
 |10:00   | 10 minute break                      | :coffee:                    |              |
-|10:10   | Count normalization and DGE analysis |                             | Matt / Lav   |
+|10:10   | [Count normalization and DGE analysis](https://docs.google.com/presentation/d/14dwy8iJuZOu7i3z6OCpq4bZ9OiWuOtv43DH1UtvLg6k/edit?usp=sharing) |                             | Matt / Lav   |
 |10:20   |                                      |                             |              |
 |10:30   |                                      |                             |              |
 |10:40   |                                      |                             |              |
