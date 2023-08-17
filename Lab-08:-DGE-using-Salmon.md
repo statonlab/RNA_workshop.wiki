@@ -21,7 +21,7 @@ Wherever you just downloaded those files to should be set as the working directo
 
 ```
 setwd("/where/you/just/copied/the/files")
-dir <- "/a/place/to/save/your/results"
+dir <- "/where/you/just/copied/the/files/salmon_results"
 ```
 
 Go ahead and load in the libraries we installed in Lab 7.
