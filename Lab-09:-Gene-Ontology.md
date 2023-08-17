@@ -15,7 +15,7 @@ library(ggplot2)
 AT_DB = "org.At.tair.db"
 BiocManager::install(AT_DB, character.only = TRUE)
 library(AT_DB, character.only = TRUE)
-keytypes(org.Dm.eg.db)
+keytypes(org.At.tair.db)
 
 # reading in data from deseq2
 data = read.csv("Significant_Genes_max2.csv", header=TRUE)
