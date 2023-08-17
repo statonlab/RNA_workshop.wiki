@@ -2,7 +2,7 @@
 
 |**Time**|**Lecture**                |**Lab**                       |**Instructor**|
 |:-      |:-                         |:-                            |:-            |
-|9:00    | Pseudoalignment           |                              | Ryan         |
+|9:00    | [Pseudoalignment](https://docs.google.com/presentation/d/1lQHScKcOaJ3ospfSEuyOLdVRHPmhNhVfEPO2hP03MDU/edit?usp=sharing)           |                              | Ryan         |
 |9:10    |                           |                              |              |
 |9:20    |                           | [[Lab 07: Pseudocounts]]     |              |
 |9:30    |                           |                              |              |
