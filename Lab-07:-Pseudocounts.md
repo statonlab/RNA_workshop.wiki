@@ -1,8 +1,10 @@
 # Pseudocounting with Salmon
 
+[Salmon documentation](https://salmon.readthedocs.io/en/latest/index.html)
+
 ## Required R packages
 
-These packages aren't required for Salmon, but it would be good to try and install them before we get to the downstream steps.
+These packages aren't required for running Salmon, but it would be good to try and install them before we get to the downstream steps.
 
 ```
 install.packages("tidyverse")
