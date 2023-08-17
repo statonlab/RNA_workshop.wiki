@@ -45,3 +45,4 @@ Gene_ontology <- gseGO(geneList=gene_list,
 
 dotplot(Gene_ontology, showCategory=10, split=".sign") + facet_grid(.~.sign)
 ```
+### [Reference to Build Custom Database](http://yulab-smu.top/biomedical-knowledge-mining-book/clusterprofiler-go.html#clusterProfiler-go-supported-organisms)
