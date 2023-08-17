@@ -12,7 +12,7 @@
 |10:10   |                           | [[Lab 08: DGE using Salmon]] | Ryan         |
 |10:20   |                           |                              |              |
 |10:30   |                           |                              |              |
-|10:40   | Gene ontology|                              | Lav  |
+|10:40   | [Gene ontology](https://docs.google.com/presentation/d/1XWR23ZPfVPJPRxgBR9PaJ5iX0Rv0kVr3/edit#slide=id.p1)|                              | Lav  |
 |10:50   |                           |                              |              |
 |11:00   | 10 minute break           | :coffee:                     |              |
 |11:10   |                           | [[Lab 09: Gene Ontology]]    | Lav        |
