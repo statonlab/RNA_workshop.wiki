@@ -16,7 +16,7 @@
 |10:50   |                           |                              |              |
 |11:00   | 10 minute break           | :coffee:                     |              |
 |11:10   |                           | [[Lab 09: Gene Ontology]]    | Lav        |
-|11:20   |                           |                              |              |
+|11:20   |                           |  [File For GO](https://drive.google.com/file/d/19k_iY0eqhIbu0N8Y_zEbfJzYMXOvc1TT/view?usp=drive_link)                            |              |
 |11:30   |                           |                              |              |
 |11:40   |                           |                              |              |
 |11:50   |                           |                              |              |
