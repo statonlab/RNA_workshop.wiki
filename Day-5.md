@@ -1,3 +1,12 @@
+## Helpful links for using High Performance & Scientific Computing resources
+
+[Bioinformatics Computing Support](https://oit.utk.edu/hpsc/overview/bioinformatics-computing-support/)
+
+[HPSC Workshops and Trainings](https://oit.utk.edu/hpsc/overview/workshop-recordings/)
+
+[HPSC Academic Resources](https://oit.utk.edu/hpsc/academic-resources/)
+
+
 ## Agenda
 
 |**Time**|**Lecture**                  |**Lab**                      |**Instructor**|
