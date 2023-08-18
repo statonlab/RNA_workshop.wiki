@@ -8,7 +8,15 @@
 
 ## Links to Single Cell Resources
 
-check back soon!
+[Best practices review](https://www.nature.com/articles/s41576-023-00586-w)
+
+[Single cell best practices online book associated with the best practices review](https://www.sc-best-practices.org/preamble.html)
+
+[Since cell analysis in Bioconductor](https://bioconductor.org/books/release/OSCA/)
+
+[Guided analysis with Seurat](https://satijalab.org/seurat/articles/pbmc3k_tutorial)
+
+[scRNA-seq technologies and applications review](https://onlinelibrary.wiley.com/doi/10.1002/ctm2.694)
 
 ## Agenda
 
