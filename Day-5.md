@@ -4,7 +4,7 @@
 |:-      |:-                           |:-                           |:-            |
 |9:00    | HPSC Resources              |                             | Izaak        |
 |9:10    |                             |                             |              |
-|9:20    | RNA-Seq design and pitfalls |                             | Matt             |
+|9:20    | [RNA-Seq design and pitfalls](https://docs.google.com/presentation/d/1ich0cht_DYPTfoL-0vhb5U03kniV5ouHrosu8Bz4baU/edit?usp=sharing) |                             | Matt             |
 |9:30    |                             |                             |              |
 |9:40    |                             |                             |              |
 |9:50    |                             |                             |              |
